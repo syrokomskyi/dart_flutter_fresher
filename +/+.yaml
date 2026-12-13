@@ -1,3 +1,4 @@
+# Implements ADR-0003: Warpgogol Open Engineering documentation standard inputs for Dart/Flutter package documentation.
 # default: overwrite
 file_conflict_resolutions:
   - name: CHANGELOG.md
