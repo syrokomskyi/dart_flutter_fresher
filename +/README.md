@@ -1,30 +1,48 @@
-# {{project_title_for_readme}}
+[**warpgogol.**](https://warpgogol.com) / open engineering
 
-{{platforms_sections}}
+{{opening_statement}}
+{{important_constraint}}
 
-{{cover_section}}
+{{core_badges}}
 
-{{shields_section}}
+{{text_links}}
 
-{{description}}
-Feel free to use it in your awesome project.
+## Quick start
 
-{{quality_code_shield}}
+{{ai_agent_prompts}}
 
-Share some ❤️ and star repo to support the [{{project_title_for_readme}}](https://github.com/{{owner_id}}/{{project_id}}).
+{{deterministic_setup}}
 
-{{article_call}}
+{{capability_map}}
 
-{{root_sections}}
+## Usage
 
-{{whats_new_section}}
+{{usage_sections}}
 
-{{welcome_section}}
+## Platform notes and limitations
 
-{{todo_section}}
+{{platform_notes}}
 
-{{ready_for}}
+## Verification
 
-{{created_with}}
+{{verification_notes}}
+
+## Contributing
+
+{{contributing_section}}
+
+## Acknowledgements
+
+{{acknowledgements}}
+
+## License and attribution
+
+{{license_and_attribution}}
 
 {{maintained_using}}
+
+**Small tools. Serious engineering.**
+
+Read the source. Run the tests. Decide for yourself.
+
+[**warpgogol.**](https://warpgogol.com) · Open Engineering

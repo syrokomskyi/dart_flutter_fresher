@@ -11,4 +11,10 @@ variables:
   owner_id: syrokomskyi
   owner_website: https://syrokomskyi.com
 
-  publisher_id: syrokomskyi.com
+  maintainer_name: Warpgogol
+  maintainer_website: https://warpgogol.com
+  publisher_id: warpgogol.com
+
+  dependency_install_command: dart pub get
+  analyze_command: dart analyze --fatal-infos --fatal-warnings
+  test_command: dart test

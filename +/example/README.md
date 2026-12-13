@@ -1,21 +1,18 @@
 # Example
 
-## Getting Started
+This example demonstrates the primary use of `{{project_title_for_readme}}`.
 
-This is a starting point for the examples of this package.
+## Prerequisites
 
-A few resources to get you started if this is your first project.
+- A Dart or Flutter SDK matching the package constraint in `pubspec.yaml`.
+- Dependencies installed in the example directory.
 
-### Dart
+## Run
 
-- [Get the Dart SDK](https://dart.dev/get-dart)
-- [Online documentation](https://dart.dev/guides)
-- [Learn Dart in Y minutes](https://learnxinyminutes.com/docs/dart)
+```sh
+cd example
+{{dependency_install_command}}
+{{example_run_command}}
+```
 
-### Flutter
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-- [Online documentation](https://flutter.dev/doc)
-- [Awesome Flutter](https://github.com/Solido/awesome-flutter)
-- [The ultimate Flutter resources](https://github.com/yassine-bennkhay/Ultimate-Flutter-Resources)
+Inspect the example source and `example/pubspec.yaml` before adapting it to an application.

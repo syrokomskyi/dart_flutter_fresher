@@ -1,0 +1,1 @@
+Read [CONTRIBUTING.md](https://github.com/syrokomskyi/flutter_image_converter/blob/master/CONTRIBUTING.md) before opening a pull request. Use [GitHub issues](https://github.com/syrokomskyi/flutter_image_converter/issues) for bug reports and feature proposals.

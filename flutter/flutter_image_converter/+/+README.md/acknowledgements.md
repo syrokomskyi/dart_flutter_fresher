@@ -1,0 +1,1 @@
+- [C Davis (`faithoflifedev`)](https://github.com/faithoflifedev) - web platform support in [PR #1](https://github.com/syrokomskyi/flutter_image_converter/pull/1).

@@ -1,2 +1,6 @@
 variables:
   workflow_file_name: dart-ci.yml
+  dependency_install_command: dart pub get
+  analyze_command: dart analyze --fatal-infos --fatal-warnings
+  test_command: dart test
+  example_run_command: dart run

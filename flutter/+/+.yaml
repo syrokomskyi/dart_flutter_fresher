@@ -1,2 +1,6 @@
 variables:
   workflow_file_name: flutter-ci.yml
+  dependency_install_command: flutter pub get
+  analyze_command: flutter analyze --fatal-infos --fatal-warnings
+  test_command: flutter test
+  example_run_command: flutter run
