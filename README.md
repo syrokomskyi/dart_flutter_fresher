@@ -17,3 +17,14 @@ or
 ```sh
 cls | dart ../fresher/bin/fresher.dart --no-upgrade .
 ```
+
+## Before publishing a package
+
+Regenerate the package through fresher and commit any resulting diff before running `dart pub publish`. Generation is idempotent, so an empty `git status` after the run means the published documentation matches the templates exactly:
+
+```sh
+dart ../fresher/bin/fresher.dart --projects <project_id> --no-upgrade --no-git-logs .
+git -C ../<project_id> status --porcelain
+```
+
+If the status is not empty, review and commit the regenerated files, then publish. Never hand-edit generated files to silence the diff — change the templates here and re-run fresher instead.
