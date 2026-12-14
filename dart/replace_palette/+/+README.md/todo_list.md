@@ -1,2 +1,0 @@
-- Respect the other colour models.
-- Example for named colors with [UniColorName package](https://github.com/syrokomskyi/uni_color_name).
