@@ -1,4 +1,4 @@
-[**warpgogol.**](https://warpgogol.com) / open engineering
+[warpgogol®](https://warpgogol.com) · open engineering
 
 {{opening_statement}}
 {{important_constraint}}
@@ -45,4 +45,4 @@
 
 Read the source. Run the tests. Decide for yourself.
 
-[**warpgogol.**](https://warpgogol.com) · Open Engineering
+[warpgogol®](https://warpgogol.com) · open engineering
