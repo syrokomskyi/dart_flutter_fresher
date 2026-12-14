@@ -1,0 +1,1 @@
+Keep many Dart and Flutter projects up to date from one external base: project files, READMEs, and dependencies are regenerated from a three-tier template hierarchy — without the tool leaving any trace inside the maintained projects.

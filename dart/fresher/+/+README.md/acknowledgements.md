@@ -1,0 +1,1 @@
+Early design feedback that shaped the tool came from the Reddit Dart community — thanks to [f3ath](https://reddit.com/user/f3ath), [passsy](https://reddit.com/user/passsy), [salakarr](https://reddit.com/user/Salakarr), and [unnghabunga](https://reddit.com/user/unnghabunga).
