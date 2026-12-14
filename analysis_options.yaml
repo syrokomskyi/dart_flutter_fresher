@@ -1,0 +1,4 @@
+analyzer:
+  exclude:
+    - dart/+/analysis_options.yaml
+    - flutter/+/analysis_options.yaml
