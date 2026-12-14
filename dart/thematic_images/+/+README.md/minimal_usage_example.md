@@ -1,7 +1,7 @@
-Generate an offline image and inspect its dimensions:
+Generate a repeatable offline image and inspect its dimensions:
 
 ```dart
-final images = LocalImages(width: 64, height: 64);
+final images = LocalImages(width: 64, height: 64, key: 0);
 final image = await images.next;
 print('${image.width}x${image.height}');
 ```
@@ -10,4 +10,4 @@ print('${image.width}x${image.height}');
 64x64
 ```
 
-`LocalImages` uses the dataset bundled into the package, so the smoke path works without network access. Use `NetworkImages` when live Openverse search results are the desired input.
+`LocalImages` uses the dataset bundled into the package, so the smoke path works without network access; the explicit key selects the same source image on every run. Use `NetworkImages` when live Openverse search results are the desired input.

@@ -1,1 +1,1 @@
-Effects are configured by sending events to the four layer blocs; the widget itself carries no visual presets — every effect is one you define.
+Effects are configured by sending events to the four layer blocs; the canvas carries no visual preset of its own — effects are composed from the widgets you inject, including the package's particle widgets.
