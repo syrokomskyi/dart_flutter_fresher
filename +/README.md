@@ -1,11 +1,6 @@
 {{engineering_imprint}}
 
-{{opening_statement}}
-{{important_constraint}}
-{{#api_fingerprint}}
-
-{{api_fingerprint}}
-{{/api_fingerprint}}
+{{opening_block}}
 
 {{core_badges}}
 
@@ -13,9 +8,7 @@
 
 ## Quick start
 
-{{deterministic_setup}}
-
-{{ai_agent_prompts}}
+{{quick_start_layers}}
 
 {{capability_map}}
 
@@ -23,7 +16,7 @@
 
 {{usage_sections}}
 
-## Contracts and limitations
+## {{limitations_heading}}
 
 {{platform_notes}}
 
