@@ -5,7 +5,7 @@ The package mirrors a slice of `dart:ui` with the same API shape, adapted from t
 | Member | Kind | Description |
 | --- | --- | --- |
 | `Color` | class | Immutable color with floating-point components, the modern `withValues` API, legacy integer constructors, and `ColorSpace` support. |
-| `ColorSpace` | enum | `sRGB` and `displayP3`. |
+| `ColorSpace` | enum | `sRGB`, `extendedSRGB`, and `displayP3`. |
 | `OffsetBase` | abstract class | Common base for `Offset` and `Size` with comparison operators. |
 | `Offset` | class | 2D vector with distance, direction, scaling, and translation operators. |
 | `Size` | class | Width-height pair with aspect ratio and containment helpers. |
