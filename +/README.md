@@ -2,6 +2,8 @@
 
 {{opening_block}}
 
+{{api_fingerprint}}
+
 {{core_badges}}
 
 {{text_links}}

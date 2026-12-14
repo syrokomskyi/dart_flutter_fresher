@@ -1,11 +1,15 @@
-Read typed content through one rooted file accessor:
+Create a tiny JSON fixture, then read it through the typed accessor:
 
 ```dart
-final f = WFile('path/prefix');
+final root = Directory('_output/wfile_demo')..createSync(recursive: true);
+File('${root.path}/map.json').writeAsStringSync('{"answer": 42}');
 
-final config = f.readAsJsonMap('map.json');
-final image = f.readAsImage('photos/1.webp');
-final type = f.mime('photos/1.webp');
+final files = WFile(root.path);
+print(files.readAsJsonMap('map.json'));
 ```
 
-Paths are segment-aware and platform-independent: `f.readAsImage(['photos', 1, 'happy.png'])` joins the segments with the correct system separator.
+```text
+{answer: 42}
+```
+
+The fixture is created by the example itself, so no pre-existing data files are required.

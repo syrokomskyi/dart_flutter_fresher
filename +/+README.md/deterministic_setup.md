@@ -9,7 +9,7 @@ Install the package:
 Import it:
 
 ```dart
-import 'package:{{project_id}}/{{project_id}}.dart';
+{{package_import}}
 ```
 
 {{minimal_usage_example}}

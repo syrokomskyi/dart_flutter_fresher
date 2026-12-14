@@ -1,0 +1,1 @@
+The package ships [agent instructions](https://github.com/syrokomskyi/flutter_image_converter/blob/master/skills/flutter-image-converter-image-conversion/SKILL.md) with an API selection guide, byte contracts, and verification commands.

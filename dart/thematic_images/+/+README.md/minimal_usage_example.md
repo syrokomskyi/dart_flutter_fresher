@@ -1,9 +1,13 @@
-Generate an image by keyword and save it:
+Generate an offline image and inspect its dimensions:
 
 ```dart
-final images = NetworkImages(keywords: ['castle']);
+final images = LocalImages(width: 64, height: 64);
 final image = await images.next;
-
-final bytes = findEncoderForNamedImage('castle.png')!.encode(image);
-File('castle.png').writeAsBytesSync(bytes);
+print('${image.width}x${image.height}');
 ```
+
+```text
+64x64
+```
+
+`LocalImages` uses the dataset bundled into the package, so the smoke path works without network access. Use `NetworkImages` when live Openverse search results are the desired input.

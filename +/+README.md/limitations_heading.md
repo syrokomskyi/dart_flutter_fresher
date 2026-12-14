@@ -1,1 +1,1 @@
-Platform notes and limitations
+Contracts and limitations

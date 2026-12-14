@@ -1,12 +1,25 @@
+Create `assets/config.json` with this content:
+
+```json
+{"answer": 42}
+```
+
+Declare it in `pubspec.yaml`:
+
+```yaml
+flutter:
+  assets:
+    - assets/config.json
+```
+
+Then load it through the asset loader:
+
 ```dart
 final fm = await CrossFileManager.create(
-  loaders: const [
-    PlainAssetsLoader(),
-    ZipAssetsLoader(),
-    PlainUrlLoader(),
-  ],
+  loaders: const [PlainAssetsLoader()],
 );
-
 final text = await fm.loadString('assets/config.json');
-final image = await fm.loadImageWidget('assets/hero.webp');
+print(text);
 ```
+
+The explicit fixture and asset declaration make the smoke path reproducible inside a Flutter project.
