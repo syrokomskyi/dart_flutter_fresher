@@ -1,4 +1,4 @@
-## For coding agents
+### For coding agents
 
 Copy a task into your coding agent.
 

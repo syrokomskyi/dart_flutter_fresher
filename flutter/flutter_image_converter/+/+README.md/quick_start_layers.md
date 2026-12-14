@@ -1,3 +1,3 @@
-{{deterministic_setup}}
-
 {{ai_agent_prompts}}
+
+{{deterministic_setup}}
