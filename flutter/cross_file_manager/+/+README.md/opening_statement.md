@@ -1,0 +1,1 @@
+Load files in Flutter apps without caring where they live: assets, the filesystem, URLs, Firebase, or inside zip archives — a chain of loaders tries each source by priority and returns the first hit as a string, file, or image.

@@ -1,0 +1,1 @@
+A Flutter canvas widget for animated interactive effects: layered background, gesture-drawn paths, tap effects, and a pool of particle widgets — orchestrated through BLoC events rather than imperative painting code.

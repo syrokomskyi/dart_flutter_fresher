@@ -1,0 +1,1 @@
+A Flutter widget for frosted-glass titles: text or any widget, blurred and tinted over a backdrop, clipped to rounded rectangles or free shapes, with gradient support — built as composable clipper and effect layers.
