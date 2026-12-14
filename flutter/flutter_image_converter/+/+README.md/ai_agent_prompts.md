@@ -1,11 +1,23 @@
-### AI-agent-assisted use
+## For coding agents
 
-Copy one of these prompts into your coding agent. Each prompt is a single line in the source; the page wraps it visually, and copying still yields the complete prompt.
+Copy a task into your coding agent.
 
-**Integrate the package into your project:**
+**Integrate the package:**
 
-> Add the Flutter package `flutter_image_converter` to this project. Use `package:flutter_image_converter/flutter_image_converter.dart` and the package's extension methods instead of handwritten conversion glue. Create a minimal working example and make any required `pubspec.yaml` or asset changes.
+```text
+Add `flutter_image_converter` to this Flutter project.
 
-**Convert an image asset and display it in a Flutter app:**
+Inspect the installed package version and public API. Replace equivalent handwritten image conversions where appropriate while preserving existing behavior. Handle conversion failures and image resource ownership. Add a minimal working example and relevant tests.
 
-> Convert an existing image asset to a `ui.Image` with `flutter_image_converter` and display it in a Flutter app. Load the asset as an `AssetImage`, await `.uiImage`, render the result, and make any required asset declarations.
+Run static analysis and tests. Report the package version, changed files, and verification results.
+```
+
+**Convert and display an asset:**
+
+```text
+Convert an existing image asset to a `ui.Image` with `flutter_image_converter` and display it in a Flutter app.
+
+Load the asset as an `AssetImage`, await `.uiImage`, render the result, and declare the asset in `pubspec.yaml`. Handle loading failures and image resource ownership. Add or update a minimal runnable example, then run static analysis and tests. Report the changed files and verification results.
+```
+
+The package ships [agent instructions](https://github.com/syrokomskyi/flutter_image_converter/blob/master/skills/flutter-image-converter-image-conversion/SKILL.md) with an API selection guide, byte contracts, and verification commands.

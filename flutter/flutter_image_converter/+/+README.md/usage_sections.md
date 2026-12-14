@@ -36,4 +36,4 @@ final provider = await uiImage.imageProvider;
 final byteData = await someImageWidget.pngByteData;
 ```
 
-Use the conversion matrix for the complete API surface. Generated API documentation gives member-level signatures.
+Use the [full conversion reference](https://github.com/syrokomskyi/flutter_image_converter/blob/master/docs/conversions.md) for the complete API surface and byte contracts. Generated API documentation gives member-level signatures.

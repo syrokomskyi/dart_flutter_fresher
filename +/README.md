@@ -1,7 +1,11 @@
-[warpgogol®](https://warpgogol.com) · open engineering
+{{engineering_imprint}}
 
 {{opening_statement}}
 {{important_constraint}}
+{{#api_fingerprint}}
+
+{{api_fingerprint}}
+{{/api_fingerprint}}
 
 {{core_badges}}
 
@@ -9,9 +13,9 @@
 
 ## Quick start
 
-{{ai_agent_prompts}}
-
 {{deterministic_setup}}
+
+{{ai_agent_prompts}}
 
 {{capability_map}}
 
@@ -19,7 +23,7 @@
 
 {{usage_sections}}
 
-## Platform notes and limitations
+## Contracts and limitations
 
 {{platform_notes}}
 
@@ -41,8 +45,4 @@
 
 {{maintained_using}}
 
-**Small tools. Serious engineering.**
-
-Read the source. Run the tests. Decide for yourself.
-
-[warpgogol®](https://warpgogol.com) · open engineering
+{{closing_signature}}
