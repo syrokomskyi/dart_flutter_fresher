@@ -1,0 +1,1 @@
+Generate an endless stream of curated thematic names in Dart: one thousand unique calibrated names per theme — AGIs, bakeries, fantasy countries, planets, stars, and volcanos — looped without repetition.
