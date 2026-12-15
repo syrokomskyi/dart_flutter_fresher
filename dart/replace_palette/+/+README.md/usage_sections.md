@@ -51,6 +51,6 @@ final image2 = await const Dresser().dressBytes(bytes, palette);
 File('result.png').writeAsBytesSync(encodePng(image));
 ```
 
-The input stays untouched in format terms — decoding is `image`-package territory — and the caller picks the output encoder. Animated multi-frame sources are recolored frame by frame.
+`dress` mutates and returns the supplied decoded image: RGB channels are replaced in place, alpha is preserved, and the caller picks the output encoder. Channel values are normalized, so non-indexed 8-bit, 16-bit, and floating-point RGB/RGBA images keep their storage format while their colors are compared in the palette's 8-bit RGB space. Grayscale sources are promoted in place to RGB or RGBA because one- and two-channel storage cannot represent a colored palette. Indexed images keep their pixel indices; their palette entries are recolored. Animated multi-frame sources are recolored frame by frame.
 
 Use the capability map for the complete API surface. Generated API documentation gives member-level signatures.

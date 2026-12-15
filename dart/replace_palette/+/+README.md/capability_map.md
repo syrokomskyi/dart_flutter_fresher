@@ -3,8 +3,8 @@
 | Member | Kind | Description |
 | --- | --- | --- |
 | `Dresser` | class | Entry point; constructed with the color-distance strategy. |
-| `dress` | method | Recolors a decoded `Image`, frame by frame and pixel by pixel. |
-| `dressBytes` | method | Decodes image bytes and recolors them. |
+| `dress` | method | Mutates and returns a decoded `Image`, recoloring RGB channels frame by frame and pixel by pixel. |
+| `dressBytes` | method | Decodes image bytes and recolors them; undecodable bytes throw `FormatException`. |
 | `dressFile` | method | Reads an image file and recolors it. |
 | `distance` | parameter | The color-distance strategy; `RgbColorSquareDistance` by default. |
 | `UniPalette` | dependency | Palette type supplied by `uni_color_name`; loaded from JSON arrays of color triplets. |
