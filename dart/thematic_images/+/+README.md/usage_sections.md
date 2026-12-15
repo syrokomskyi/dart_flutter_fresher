@@ -41,9 +41,11 @@ final image = await images.next;
 ### Saving the result
 
 ```dart
-const file = 'example_image.png';
+const file = '_output/example_image.png';
 final encoder = findEncoderForNamedImage(file)!;
-File(file).writeAsBytesSync(encoder.encode(image));
+File(file)
+  ..createSync(recursive: true)
+  ..writeAsBytesSync(encoder.encode(image));
 ```
 
 The generator returns the `Image` type of the [`image`](https://pub.dev/packages/image) package — encoding, further transforms, and format conversion are its domain.

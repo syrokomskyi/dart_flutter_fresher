@@ -1,0 +1,1 @@
+CI runs on Dart stable on Ubuntu. The workflow checks formatting, runs fatal-info/fatal-warning static analysis, and executes deterministic unit tests; the live Openverse smoke test is tagged `network` and excluded from CI.
