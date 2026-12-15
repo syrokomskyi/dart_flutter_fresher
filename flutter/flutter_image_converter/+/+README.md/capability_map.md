@@ -2,7 +2,7 @@
 
 [![Conversion map for flutter_image_converter](https://raw.githubusercontent.com/syrokomskyi/flutter_image_converter/master/images/conversion-map.webp)](https://github.com/syrokomskyi/flutter_image_converter/blob/master/images/conversion-map.svg)
 
-The diagram is an orientation aid. The compact matrix is the direction-level reference; the [full conversion reference](https://github.com/syrokomskyi/flutter_image_converter/blob/master/docs/conversions.md) is the member-level authority. The editable SVG source is [images/conversion-map.svg](https://github.com/syrokomskyi/flutter_image_converter/blob/master/images/conversion-map.svg).
+The diagram is an orientation aid. The compact matrix is the direction-level reference; the [full conversion reference](https://github.com/syrokomskyi/flutter_image_converter/blob/master/doc/conversions.md) is the member-level authority. The editable SVG source is [images/conversion-map.svg](https://github.com/syrokomskyi/flutter_image_converter/blob/master/images/conversion-map.svg).
 
 | From / To | `image.Image` | `ui.Image` | `widget.Image` | `ImageProvider` | encoded bytes |
 | --- | --- | --- | --- | --- | --- |
