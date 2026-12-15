@@ -12,7 +12,7 @@ The package extends `Object`, `String`, `Vector2`, and the JSON typedefs `JsonMa
 | `String` | `sjsonWithoutWrappers` | getter | Strips the outermost wrapper and the common indentation of a JSON string. |
 | `JsonMap` | `blured()` | method | Returns a copy with string values masked when the key contains a secret-like fragment. |
 | `JsonMap` | `jsonWithSignificantFields` | getter | Returns a copy without proto3-style default values; recurses into nested maps. |
-| `JsonMap` | `sJsonWithSignificantFields` | getter | String form of `jsonWithSignificantFields`. |
+| `JsonMap` | `sJsonWithSignificantFields` | getter | JSON-encoded string form of `jsonWithSignificantFields`. |
 | `JsonMap` | `sjsonWithoutWrappers` | getter | Convenience shortcut through the string form. |
 | `JsonList` | `sjsonWithoutWrappers` | getter | Convenience shortcut through the string form. |
 | `Vector2` | `json` | getter | Encodes the vector as a `[x, y]` list. |

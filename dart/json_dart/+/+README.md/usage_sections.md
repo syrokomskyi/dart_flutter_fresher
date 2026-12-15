@@ -58,6 +58,6 @@ print(json.jsonWithSignificantFields);
 {ok: true}
 ```
 
-The removal follows the proto3 default-value rules and recurses into nested maps. Use `sJsonWithSignificantFields` for the string form.
+The removal follows the proto3 default-value rules and recurses into nested maps. Use `sJsonWithSignificantFields` for the JSON-encoded string form.
 
 Use the capability map for the complete API surface. Generated API documentation gives member-level signatures.
