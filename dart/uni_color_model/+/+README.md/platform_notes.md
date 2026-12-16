@@ -1,4 +1,4 @@
-The package is pure Dart and runs wherever the Dart SDK runs.
+The package is pure Dart and runs wherever the Dart SDK runs, including web and WebAssembly targets. Only `UniPalette.file` is platform-specific because file-system access requires `dart:io`; in-memory palette construction remains platform-neutral.
 
 Only RGB/ARGB conversion paths are implemented in practice. CMYK, HSL, HSV, and XYZ appear in the `ColorModel` vocabulary but do not have general conversion implementations.
 
