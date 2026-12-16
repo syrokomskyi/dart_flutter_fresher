@@ -10,6 +10,6 @@
 | `CheckedDomain` | type | One domain and its `RegisteredStatus`. |
 | `RegisteredStatus` | enum | `taken`, `available`, or `unknown` when the registry answer is inconclusive. |
 | `defaultTlds` | constant | The default set of top-level domains checked when none is passed. |
-| `String.isValidDomain` | getter | Whether the string is a syntactically valid domain. |
-| `String.sanitizeDomain` | getter | Strips scheme, `www`, paths, and ports down to the bare domain. |
-| `String.splitNameTldDomain` | getter | Splits a domain string into its name and TLD parts. |
+| `String.isValidDomain` | getter | Whether the string is a syntactically valid bare domain or scheme-qualified host without a path beyond `/`, query, fragment, explicit port, or userinfo. |
+| `String.sanitizeDomain` | getter | Strips scheme, one leading `www.` label, paths, and ports down to the bare domain; returns an empty string for invalid or non-dotted hosts. |
+| `String.splitNameTldDomain` | getter | Splits a domain string into its name and TLD parts, recognizing the common multi-label suffixes `co.in`, `co.nz`, `co.uk`, `com.au`, and `com.mx`. |

@@ -14,3 +14,5 @@ All notable changes to this project are documented here. Entries are grouped by 
 ### Docs
 
 - The templates in this repository remain the source of truth for generated package documentation in the Dart/Flutter fleet.
+- Corrected the Fresher usage example to name the current `warpgogol.com` publisher.
+- Synchronized the domain package README contract details back into their product overlays so regeneration preserves the reviewed behavior documentation.
