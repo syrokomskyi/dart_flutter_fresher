@@ -1,0 +1,3 @@
+Build a small color naming command with `uni_color_name` in a Dart application.
+
+Accept one RGB hex color, parse it with the re-exported color model API, print the exact Zeplin palette name when present, and otherwise print the nearest Zeplin color using `RgbColorSqrtDistance`. Inspect the installed package version and public API before changing code. Preserve existing behavior, handle malformed input deliberately, and make any required project changes. Keep the implementation self-contained, add or update a minimal working example and relevant tests, then run static analysis and tests. Report the package version, changed files, and verification results.

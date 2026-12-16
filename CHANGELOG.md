@@ -4,6 +4,16 @@ All notable changes to this project are documented here. Entries are grouped by 
 
 ## Unreleased
 
+### Added
+
+- Added product-specific Fresher overlays for the remaining controlled publishable packages that were outside the documentation-standard inventory: `dart_company_lints`, `dart_tiledmap`, `uni_color_model`, `uni_color_name`, and `uni_color_palette`.
+- Added product-specific license inputs for packages whose copyright attribution must not collapse into the generic license template, including the Blue Fire attribution in `dart_tiledmap`.
+
+### Changed
+
+- Introduced the `default_branch` template variable instead of hardcoding `master` in repository links and CI branch triggers.
+- Changed generated Dart and Flutter CI format gates to format tracked Dart files rather than scanning ignored generated/build output with `dart format .`.
+
 ## 2026-12-16
 
 ### Changed

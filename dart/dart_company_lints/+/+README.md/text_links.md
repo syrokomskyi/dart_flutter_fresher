@@ -1,0 +1,1 @@
+[pub.dev](https://pub.dev/packages/{{project_id}}) | [Repository](https://github.com/{{owner_id}}/{{project_id}}) | [License](https://github.com/{{owner_id}}/{{project_id}}/blob/{{default_branch}}/LICENSE)

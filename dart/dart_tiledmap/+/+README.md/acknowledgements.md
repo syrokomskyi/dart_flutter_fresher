@@ -1,0 +1,1 @@
+Derived from the [`tiled`](https://pub.dev/packages/tiled) package by Blue Fire; the upstream implementation provided most of the original parser code. The upstream copyright is preserved in `LICENSE`.

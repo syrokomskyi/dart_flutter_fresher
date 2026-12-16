@@ -1,1 +1,1 @@
-Read [CONTRIBUTING.md](https://github.com/{{owner_id}}/{{project_id}}/blob/master/CONTRIBUTING.md) before opening a pull request. Use [GitHub issues](https://github.com/{{owner_id}}/{{project_id}}/issues) for bug reports and feature proposals.
+Read [CONTRIBUTING.md](https://github.com/{{owner_id}}/{{project_id}}/blob/{{default_branch}}/CONTRIBUTING.md) before opening a pull request. Use [GitHub issues](https://github.com/{{owner_id}}/{{project_id}}/issues) for bug reports and feature proposals.

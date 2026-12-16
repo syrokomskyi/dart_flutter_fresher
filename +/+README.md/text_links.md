@@ -1,1 +1,1 @@
-[pub.dev](https://pub.dev/packages/{{project_id}}) | [API reference](https://pub.dev/documentation/{{project_id}}/latest/) | [Repository](https://github.com/{{owner_id}}/{{project_id}}) | [License](https://github.com/{{owner_id}}/{{project_id}}/blob/master/LICENSE)
+[pub.dev](https://pub.dev/packages/{{project_id}}) | [API reference](https://pub.dev/documentation/{{project_id}}/latest/) | [Repository](https://github.com/{{owner_id}}/{{project_id}}) | [License](https://github.com/{{owner_id}}/{{project_id}}/blob/{{default_branch}}/LICENSE)

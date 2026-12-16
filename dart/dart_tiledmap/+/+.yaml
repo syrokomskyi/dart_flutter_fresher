@@ -1,0 +1,4 @@
+variables:
+  project_id: dart_tiledmap
+  project_title: Dart TiledMap
+  project_title_for_readme: Dart TiledMap

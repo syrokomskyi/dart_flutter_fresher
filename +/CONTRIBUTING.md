@@ -29,8 +29,8 @@ dart run skills_lint --skills-directory ./skills --published-skill-name --check-
 
 ## Style
 
-Follow [STYLEGUIDE.md](https://github.com/{{owner_id}}/{{project_id}}/blob/master/STYLEGUIDE.md). The analyzer and formatter are the executable baseline; do not disable lint rules without explaining the reason in the change.
+Follow [STYLEGUIDE.md](https://github.com/{{owner_id}}/{{project_id}}/blob/{{default_branch}}/STYLEGUIDE.md). The analyzer and formatter are the executable baseline; do not disable lint rules without explaining the reason in the change.
 
 ## Security reports
 
-Do not report vulnerabilities in public issues or pull requests. Use the process in [SECURITY.md](https://github.com/{{owner_id}}/{{project_id}}/blob/master/SECURITY.md).
+Do not report vulnerabilities in public issues or pull requests. Use the process in [SECURITY.md](https://github.com/{{owner_id}}/{{project_id}}/blob/{{default_branch}}/SECURITY.md).

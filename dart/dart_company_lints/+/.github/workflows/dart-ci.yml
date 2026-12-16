@@ -1,0 +1,32 @@
+name: Dart CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+
+      - name: Install dependencies
+        run: dart pub get
+
+      - name: Format code
+        shell: bash
+        run: |
+          if git ls-files '*.dart' | grep -q .; then
+            git ls-files -z '*.dart' | xargs -0 dart format --output=none --set-exit-if-changed
+          else
+            echo "No tracked Dart sources; skipping format check."
+          fi
+
+      - name: Analyze code
+        run: dart analyze

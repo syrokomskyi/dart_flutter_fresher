@@ -1,0 +1,3 @@
+Parse a small Tiled TMX map with `dart_tiledmap` in a Dart application and print an inventory of its layers, tilesets, and non-empty tile global ids.
+
+Use an embedded TMX fixture or a clearly declared fixture file. Inspect the installed package version and public API before changing code. Preserve existing behavior, handle malformed input deliberately, implement external tileset loading only if the fixture requires it, and make any required project changes. Keep the implementation self-contained, add or update a minimal working example and relevant tests, then run static analysis and tests. Report the package version, changed files, and verification results.

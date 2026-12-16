@@ -1,0 +1,5 @@
+variables:
+  project_id: dart_company_lints
+  project_title: Dart Company Lints
+  project_title_for_readme: Dart Company Lints
+  default_branch: main
