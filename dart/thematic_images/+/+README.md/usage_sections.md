@@ -36,7 +36,30 @@ final images = LocalImages(width: 512, height: 512);
 final image = await images.next;
 ```
 
-`LocalImages` never touches the network: it draws from the dataset compiled into the package and resizes with cubic interpolation.
+`LocalImages` never touches the network: it draws from compact base64 payloads decoded lazily at runtime and resizes with cubic interpolation. The bundled scenes are deterministic procedural placeholders rather than photographs or copied artwork.
+
+### Auditing and supplying datasets
+
+Every bundled image carries public provenance metadata:
+
+```dart
+final asset = localImageAssets.first;
+print('${asset.title}: ${asset.license}, sha256 ${asset.sha256}');
+print(asset.provenance);
+```
+
+Applications that own or audit their own assets can inject them through the dataset adapter seam:
+
+```dart
+final images = LocalImages(
+  width: 256,
+  height: 256,
+  key: 0,
+  assets: [localImageAssets.first],
+);
+```
+
+In the repository, `assets/local-images/manifest.json` records the canonical binary file, keywords, digest, license, source recipe, and provenance statement for each bundled asset. Tests verify that the manifest, binary WebP files, and embedded base64 payloads remain synchronized.
 
 ### Saving the result
 

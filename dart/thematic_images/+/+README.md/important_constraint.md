@@ -1,1 +1,1 @@
-The network generator performs live searches and downloads; use `LocalImages` with an explicit key when offline or repeatable output matters.
+The network generator performs live searches and downloads; use `LocalImages` with an explicit key when offline or repeatable output matters. Bundled offline artwork is deliberately procedural placeholder art with auditable provenance, not stock photography.

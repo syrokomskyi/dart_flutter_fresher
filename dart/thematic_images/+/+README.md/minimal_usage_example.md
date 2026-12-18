@@ -10,4 +10,4 @@ print('${image.width}x${image.height}');
 64x64
 ```
 
-`LocalImages` uses the dataset bundled into the package, so the smoke path works without network access; the explicit key selects the same source image on every run. Use `NetworkImages` when live Openverse search results are the desired input.
+`LocalImages` uses the compact procedural dataset bundled into the package, so the smoke path works without network access; the explicit key selects the same source image within one package version. Use `NetworkImages` when live Openverse search results are the desired input.
