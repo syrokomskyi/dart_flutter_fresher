@@ -5,7 +5,7 @@ The main library `package:id_gen/id_gen.dart` exports the generator classes and 
 | Member | Kind | Description |
 | --- | --- | --- |
 | `UuidV4Gen` | class | UUID v4 generator; `next` and `get` return a random UUID string. `UuidGen` is a typedef for it. |
-| `HumanIdGen` | class | Converts text to a Latin slug; `HidGen` is the short typedef. Configured through `HumanIdGenOptions`. |
+| `HumanIdGen` | class | Converts source text to a Latin slug through `get(source)`; `next` is unsupported because source text is required. `HidGen` is the short typedef. Configured through `HumanIdGenOptions`. |
 | `TimeIdGen` | class | Always-increasing integer IDs derived from system time, in milliseconds or microseconds. |
 | `TransitIdGen` | class | Integer IDs stepping by a fixed delta from a start value, in either direction. |
 | `HasStringIdMix` | mixin | Adds `hid`, `uid`, and a auto-selecting `id` to any class. |

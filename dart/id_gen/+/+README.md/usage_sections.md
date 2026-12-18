@@ -26,7 +26,7 @@ print(gen.get('Тема статті чи назва курсу'));
 tema-stati-chy-nazva-kursu
 ```
 
-The default replacement tables transliterate Belarusian, Russian, and Ukrainian Cyrillic letters to Latin; spaces and underscores become the separator, non-word characters collapse into it, and repeated characters are squeezed. `HumanIdGenOptions` controls the separator (empty or one character), casing, trimming, and custom replacement or removal tables.
+The default replacement tables transliterate Belarusian, Russian, and Ukrainian Cyrillic letters to Latin; spaces and underscores become the separator, non-word characters collapse into it, and repeated characters are squeezed. `HumanIdGenOptions` controls the separator (empty or one character), casing, trimming, and custom replacement or removal tables. `HumanIdGen.next` is unsupported: a human-readable identifier is derived from source text, so call `get(source)` explicitly. Missing or non-string source values are rejected with `ArgumentError`.
 
 ### Incremental and decremental integers
 
