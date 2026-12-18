@@ -29,6 +29,25 @@ Size(10.0, 20.0)
 Rect.fromLTRB(0.0, 0.0, 100.0, 50.0)
 ```
 
+### Locales
+
+```dart
+const locale = Locale.fromSubtags(
+  languageCode: 'zh',
+  scriptCode: 'Hans',
+  countryCode: 'CN',
+);
+print(locale);
+print(locale.toLanguageTag());
+print(const Locale('iw').languageCode);
+```
+
+```text
+zh_Hans_CN
+zh-Hans-CN
+he
+```
+
 ### Interpolation helpers
 
 ```dart

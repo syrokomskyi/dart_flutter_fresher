@@ -10,6 +10,7 @@ The package mirrors a slice of `dart:ui` with the same API shape, adapted from t
 | `Offset` | class | 2D vector with distance, direction, scaling, and translation operators. |
 | `Size` | class | Width-height pair with aspect ratio and containment helpers. |
 | `Rect` | class | Immutable rectangle with construction, intersection, and containment geometry. |
+| `Locale` | class | Unicode language, script, and region identifier with deprecated-subtag canonicalization and BCP47 output. |
 | `lerpDouble` | function | Linear interpolation tolerating null operands. |
 | `clampDouble` | function | Clamps a value into a range. |
 
