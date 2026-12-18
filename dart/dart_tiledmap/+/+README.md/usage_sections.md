@@ -31,7 +31,20 @@ final tile = map.tileByGid(1);
 
 ### External tilesets
 
-TMX files can reference external `.tsx` tilesets. The package deliberately does not decide how files are loaded. Implement `TsxProvider` or pass a provider function to `TiledMap.fromString`:
+TMX files can reference external `.tsx` tilesets. The core library deliberately does not decide how files or assets are loaded. On the Dart VM, opt into the file-backed adapter:
+
+```dart
+import 'package:dart_tiledmap/dart_tiledmap_io.dart';
+
+final map = await TiledMap.fromString(
+  tmxString,
+  (key) => FileTsxProvider.parse(key, basePath: 'assets/maps'),
+);
+```
+
+`basePath` resolves where the file is read from; the original Tiled `source` key is still used to match the provider to the map. Omit `basePath` when keys are already correct relative to the process working directory, or pass absolute paths.
+
+Flutter, web, test, and asset-driven applications can implement `TsxProvider` directly and pass any provider function to `TiledMap.fromString`:
 
 ```dart
 final map = await TiledMap.fromString(
@@ -40,4 +53,4 @@ final map = await TiledMap.fromString(
 );
 ```
 
-`loadTsxProviderFor` is application-owned: it may read assets, files, or bundled test fixtures depending on the host application.
+`loadTsxProviderFor` is application-owned: it may read assets, files, network resources, or bundled test fixtures depending on the host application.

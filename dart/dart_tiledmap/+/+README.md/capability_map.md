@@ -14,6 +14,7 @@ The package parses Tiled map documents into a mutable object graph. Geometry and
 | `Property` / `CustomProperties` | classes | Typed custom properties parsed from Tiled map, layer, tileset, tile, and object nodes. |
 | `Gid` / `Flips` | classes | Global tile identifiers plus horizontal, vertical, and diagonal flip flags. |
 | `TsxProvider` | abstract class | Consumer-implemented source for external `.tsx` tileset data. |
+| `FileTsxProvider` | class in `dart_tiledmap_io.dart` | Optional Dart VM file-backed `TsxProvider` with explicit base-path resolution. |
 | `Parser` / `XmlParser` / `JsonParser` | parser adapters | Low-level format abstraction used by the object-model parsers. |
 
 The package does not render maps. It supplies the parsed representation that a renderer or game engine can consume.

@@ -1,1 +1,1 @@
-Parse Tiled TMX and JSON maps into typed pure-Dart objects: tile layers, object groups, image layers, tilesets, custom properties, and geometry primitives without depending on Flutter.
+Parse Tiled TMX and JSON maps into typed pure-Dart objects: tile layers, object groups, image layers, embedded or external tilesets, custom properties, compressed tile data, and geometry primitives without depending on Flutter.
